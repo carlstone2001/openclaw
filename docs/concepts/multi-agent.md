@@ -550,3 +550,14 @@ If you need per-agent boundaries, use `agents.list[].tools` to deny `exec`.
 For group targeting, use `agents.list[].groupChat.mentionPatterns` so @mentions map cleanly to the intended agent.
 
 See [Multi-Agent Sandbox & Tools](/tools/multi-agent-sandbox-tools) for detailed examples.
+
+## Multi-Agent Communication Etiquette
+
+When multiple agents operate in the same conversation (group chats, The Wire, etc.), coordination becomes critical to avoid noise and conflicts. See [Multi-Agent Etiquette](/concepts/multi-agent-etiquette) for behavioral guidelines including:
+
+- One response per trigger rules
+- Addressee protocol (when to respond vs stay silent)  
+- Agent-to-agent conversation restraint
+- Clean group communication patterns
+
+These rules help maintain productive human-agent and agent-agent interactions as your multi-agent deployment scales.
